@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="FTA Management — Lebanon's premier full-service talent agency specializing in production, modeling, casting, and public relations. Based in Beirut.">
+  <title>FTA Management — Talent Agency, Beirut</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <img src="logono.png" alt="FTA Management" class="loader-logo" id="loader-brand">
+      <p class="loader-tagline">Connecting Talent with the World</p>
+      <div class="loader-bar-wrap"><div id="loader-bar"></div></div>
+      <div class="loader-percent-wrap"><span id="loader-percent">0</span><span>%</span></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header id="navbar">
+    <a href="index.html" class="nav-logo">
+      <img src="LOGO.jpg" alt="FTA Management" class="nav-logo-img">
+    </a>
+    <nav class="nav-links">
+      <a href="index.html"        class="nav-link">Home</a>
+      <a href="models.html"       class="nav-link">Models</a>
+      <a href="music-videos.html" class="nav-link">Music Videos</a>
+      <a href="apply.html"        class="nav-link">Apply</a>
+      <a href="contact.html"      class="nav-link">Contact</a>
+    </nav>
+    <button id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div id="menu-overlay"></div>
+  <div id="mobile-menu">
+    <nav class="mobile-nav">
+      <a href="index.html"        class="mobile-nav-link">Home</a>
+      <a href="models.html"       class="mobile-nav-link">Models</a>
+      <a href="music-videos.html" class="mobile-nav-link">Music Videos</a>
+      <a href="apply.html"        class="mobile-nav-link">Apply</a>
+      <a href="contact.html"      class="mobile-nav-link">Contact</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <div class="mobile-menu-socials">
+        <a href="#" target="_blank" rel="noopener">IG</a>
+        <a href="#" target="_blank" rel="noopener">FB</a>
+        <a href="#" target="_blank" rel="noopener">TT</a>
+        <a href="#" target="_blank" rel="noopener">YT</a>
+      </div>
+      <p>+961 76 776 923</p>
+    </div>
+  </div>
+
+  <!-- ══ HERO — transparent, canvas visible behind ══════════ -->
+  <section id="hero">
+
+    <div class="hero-eyebrow-bar">
+      <span class="hero-eyebrow">EST. 2015 &nbsp;·&nbsp; BEIRUT, LEBANON</span>
+    </div>
+
+    <div class="hero-body">
+      <div class="hero-logo-wrap">
+        <img src="logono.png" alt="FTA Management" class="hero-logo-img">
+      </div>
+      <div class="hero-role-row">
+        <span class="hero-role-dash">&#x2014;</span>
+        <span id="hero-role" class="hero-role">CASTING</span>
+        <span class="hero-role-dash">&#x2014;</span>
+      </div>
+    </div>
+
+    <div class="hero-foot">
+      <p class="hero-desc">Lebanon's premier full-service talent agency. We connect extraordinary individuals with global brands across film, television, and digital media.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary"  data-modal="modal-talent">DISCOVER TALENT</button>
+        <button class="btn-outline"  data-modal="modal-inquiry">GET IN TOUCH</button>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <span class="scroll-label">SCROLL</span>
+      <span class="scroll-line"></span>
+    </div>
+
+  </section>
+
+  <!-- ══ CANVAS (fixed, z-index:1) ══════════════════════════ -->
+  <div id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- ══ DARK OVERLAY (fixed, z-index:2) ═══════════════════ -->
+  <div id="dark-overlay"></div>
+
+  <!-- ══ MARQUEE (fixed, z-index:6) ════════════════════════ -->
+  <div id="hero-marquee" class="marquee-wrap">
+    <div class="marquee-text">
+      PRODUCTION &nbsp;·&nbsp; MODELING &nbsp;·&nbsp; CASTING &nbsp;·&nbsp; PUBLIC RELATIONS &nbsp;·&nbsp; TALENT MANAGEMENT &nbsp;·&nbsp; BEIRUT &nbsp;·&nbsp;
+      PRODUCTION &nbsp;·&nbsp; MODELING &nbsp;·&nbsp; CASTING &nbsp;·&nbsp; PUBLIC RELATIONS &nbsp;·&nbsp; TALENT MANAGEMENT &nbsp;·&nbsp; BEIRUT &nbsp;·&nbsp;
+    </div>
+  </div>
+
+  <!-- ══ SCROLL SECTIONS (fixed, z-index:5) ════════════════ -->
+  <section class="scroll-section align-left" data-enter="8" data-leave="46" data-animation="slide-left">
+    <div class="section-inner">
+      <span class="section-label">001 &nbsp;—&nbsp; OUR STORY</span>
+      <h2 class="section-heading">Storytelling<br>Through Talent</h2>
+      <p class="section-body">Founded in the heart of Beirut, FTA Management bridges exceptional individuals with world-class brands across every media genre.</p>
+    </div>
+  </section>
+
+  <section class="scroll-section align-right" data-enter="62" data-leave="97" data-animation="slide-right">
+    <div class="section-inner">
+      <span class="section-label">002 &nbsp;—&nbsp; THE VISION</span>
+      <h2 class="section-heading">Where Excellence<br>Meets Opportunity</h2>
+      <p class="section-body">From runway to screen, our curated roster of actors, models, and artists brings creative visions to life with precision and passion.</p>
+    </div>
+  </section>
+
+  <!-- ══ SCROLL CONTAINER (800vh spacer) ═══════════════════ -->
+  <div id="scroll-container"></div>
+
+  <!-- ══ MAIN CONTENT (solid bg, covers canvas) ════════════ -->
+  <main id="main-content">
+
+    <!-- SERVICES -->
+    <section id="services" class="section-padded">
+      <div class="section-header">
+        <span class="eyebrow-text">WHAT WE DO</span>
+        <h2 class="section-title">Our Services</h2>
+      </div>
+      <div class="bento-grid">
+
+        <div class="bento-item col-7">
+          <div class="bento-num">01</div>
+          <div class="bento-content">
+            <h3 class="bento-title">Cast Actors</h3>
+            <p class="bento-sub">Leading &amp; secondary roles for TVCs, music videos, TV series, and feature films. Extras and supporting cast included.</p>
+            <button class="bento-cta" data-modal="modal-inquiry">Request Talent →</button>
+          </div>
+        </div>
+
+        <div class="bento-item col-5">
+          <div class="bento-num">02</div>
+          <div class="bento-content">
+            <h3 class="bento-title">Fashion Models</h3>
+            <p class="bento-sub">Editorial, runway, fitness, face, and parts models to global standard.</p>
+            <button class="bento-cta" data-modal="modal-inquiry">Request Talent →</button>
+          </div>
+        </div>
+
+        <div class="bento-item col-5">
+          <div class="bento-num">03</div>
+          <div class="bento-content">
+            <h3 class="bento-title">All Talents</h3>
+            <p class="bento-sub">Dancers, singers, fitness trainers, painters, graffiti artists, and TV presenters.</p>
+            <button class="bento-cta" data-modal="modal-inquiry">Request Talent →</button>
+          </div>
+        </div>
+
+        <div class="bento-item col-7">
+          <div class="bento-num">04</div>
+          <div class="bento-content">
+            <h3 class="bento-title">Celebrity &amp; PR</h3>
+            <p class="bento-sub">Celebrity endorsements, social media ambassadors, artist booking, talent management, and public relations campaigns.</p>
+            <button class="bento-cta" data-modal="modal-inquiry">Request Talent →</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STORY PILLS -->
+    <section id="story" class="section-padded">
+      <div class="pills-wrap">
+        <div class="pill">
+          <span class="pill-label">FOUNDED</span>
+          <h3 class="pill-heading">Heart of Beirut</h3>
+          <p class="pill-body">Born from a passion for connecting Lebanon's finest talent with the world's top brands and productions.</p>
+        </div>
+        <div class="pill">
+          <span class="pill-label">TRANSMEDIA</span>
+          <h3 class="pill-heading">Full Coverage</h3>
+          <p class="pill-body">Film, TV, digital, advertising, and live events — we span every platform and genre without limit.</p>
+        </div>
+        <div class="pill">
+          <span class="pill-label">NETWORK</span>
+          <h3 class="pill-heading">Middle East &amp; Beyond</h3>
+          <p class="pill-body">Our connections place talent across regional and international productions from Beirut to the Gulf and Europe.</p>
+        </div>
+        <div class="pill">
+          <span class="pill-label">TALENT</span>
+          <h3 class="pill-heading">Fresh &amp; Established</h3>
+          <p class="pill-body">From rising stars to iconic names, we manage careers at every stage of the journey with dedication.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section id="stats">
+      <div class="stats-inner">
+        <div class="stat-item">
+          <div class="stat-num-wrap">
+            <span class="stat-number" data-value="200" data-decimals="0">0</span>
+            <span class="stat-suffix">+</span>
+          </div>
+          <span class="stat-label">Talents Represented</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num-wrap">
+            <span class="stat-number" data-value="14" data-decimals="0">0</span>
+            <span class="stat-suffix">&nbsp;</span>
+          </div>
+          <span class="stat-label">Music Videos Produced</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-num-wrap">
+            <span class="stat-number" data-value="6" data-decimals="0">0</span>
+            <span class="stat-suffix">&nbsp;</span>
+          </div>
+          <span class="stat-label">Social Media Platforms</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer">
+
+      <div class="footer-marquee-wrap">
+        <div class="footer-marquee">
+          FTA MANAGEMENT &nbsp;·&nbsp; BEIRUT &nbsp;·&nbsp; PRODUCTION &nbsp;·&nbsp; MODELING &nbsp;·&nbsp; CASTING &nbsp;·&nbsp; PUBLIC RELATIONS &nbsp;·&nbsp;
+          FTA MANAGEMENT &nbsp;·&nbsp; BEIRUT &nbsp;·&nbsp; PRODUCTION &nbsp;·&nbsp; MODELING &nbsp;·&nbsp; CASTING &nbsp;·&nbsp; PUBLIC RELATIONS &nbsp;·&nbsp;
+        </div>
+      </div>
+
+      <div class="footer-cta">
+        <h2 class="footer-heading">Ready to Collaborate?</h2>
+        <p class="footer-sub">Applications open. Brands and creatives, let's connect.</p>
+        <div class="footer-btns">
+          <button class="btn-primary"  data-modal="modal-inquiry">APPLY NOW</button>
+          <a href="tel:+96176776923"   class="btn-outline">+961 76 776 923</a>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <div class="footer-col">
+          <img src="LOGO.jpg" alt="FTA Management" class="footer-logo">
+          <p class="footer-about">Lebanon's premier full-service talent agency specializing in production, modeling, casting, and public relations since 2015.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navigate</h4>
+          <a href="index.html"        class="footer-link">Home</a>
+          <a href="models.html"       class="footer-link">Models</a>
+          <a href="music-videos.html" class="footer-link">Music Videos</a>
+          <a href="apply.html"        class="footer-link">Apply</a>
+          <a href="contact.html"      class="footer-link">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Contact</h4>
+          <span class="footer-detail">Beirut, Lebanon</span>
+          <span class="footer-detail">Mon – Fri &nbsp; 9:00 AM – 6:00 PM</span>
+          <a href="tel:+96176776923"        class="footer-detail footer-link">+961 76 776 923</a>
+          <a href="mailto:info@ftamgmt.com" class="footer-detail footer-link">info@ftamgmt.com</a>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-col-title">Follow Us</h4>
+          <div class="footer-socials">
+            <a href="#" class="social-link" target="_blank" rel="noopener">Facebook</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener">Instagram</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener">YouTube</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener">TikTok</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="#" class="social-link" target="_blank" rel="noopener">Snapchat</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 FTA Management. All rights reserved.</p>
+        <p>Beirut, Lebanon</p>
+      </div>
+
+    </footer>
+  </main>
+
+  <!-- ══ MODAL: INQUIRY ═════════════════════════════════════ -->
+  <div id="modal-inquiry" class="modal-wrap">
+    <div class="modal-overlay"></div>
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close">&#x2715;</button>
+      <h3 class="modal-title">Work With Us</h3>
+      <p class="modal-sub">Tell us about your project and we'll connect you with the right talent.</p>
+      <form class="modal-form" id="inquiry-form" novalidate>
+        <div class="form-row">
+          <input type="text"  class="form-input" placeholder="Full Name"     required>
+          <input type="email" class="form-input" placeholder="Email Address" required>
+        </div>
+        <input type="tel" class="form-input" placeholder="Phone Number">
+        <select class="form-select">
+          <option value="" disabled selected>I'm interested in…</option>
+          <option>Casting</option>
+          <option>Modeling</option>
+          <option>Celebrity Booking</option>
+          <option>PR &amp; Branding</option>
+          <option>Other</option>
+        </select>
+        <textarea class="form-textarea" placeholder="Tell us more about your project…" rows="4"></textarea>
+        <button type="submit" class="btn-primary full-width">SEND MESSAGE</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ══ MODAL: TALENT ROSTER ══════════════════════════════ -->
+  <div id="modal-talent" class="modal-wrap modal-wide">
+    <div class="modal-overlay"></div>
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close">&#x2715;</button>
+      <h3 class="modal-title">Our Talent Roster</h3>
+      <p class="modal-sub">Browse our full range of talent categories available for booking.</p>
+      <div class="modal-tabs">
+        <button class="tab-btn active" data-tab="actors">ACTORS</button>
+        <button class="tab-btn"        data-tab="models">MODELS</button>
+        <button class="tab-btn"        data-tab="talents">TALENTS</button>
+        <button class="tab-btn"        data-tab="celebrity">CELEBRITY</button>
+      </div>
+      <div class="tab-content active" id="tab-actors">
+        <ul class="talent-list">
+          <li>Leading role actors — TVCs, TV series &amp; feature films</li>
+          <li>Secondary role &amp; supporting cast</li>
+          <li>Extras for music videos, TVCs &amp; commercials</li>
+          <li>Child and teen actors</li>
+          <li>Voice-over artists</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-models">
+        <ul class="talent-list">
+          <li>Fashion (editorial) models</li>
+          <li>Runway &amp; catwalk models</li>
+          <li>Fitness &amp; athletic models</li>
+          <li>Face &amp; beauty models</li>
+          <li>Parts models — hands, legs, arms</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-talents">
+        <ul class="talent-list">
+          <li>Dancers (all styles) &amp; choreographers</li>
+          <li>Singers, musicians &amp; voice artists</li>
+          <li>Zumba instructors &amp; fitness trainers</li>
+          <li>Visual artists — painters &amp; graffiti artists</li>
+          <li>TV presenters &amp; show hosts</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-celebrity">
+        <ul class="talent-list">
+          <li>Celebrity endorsements &amp; brand ambassadors</li>
+          <li>Social media influencer campaigns</li>
+          <li>Artist booking for events &amp; shows</li>
+          <li>Long-term talent management</li>
+          <li>Photographers, videographers &amp; directors</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ SCRIPTS ════════════════════════════════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/loading.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
